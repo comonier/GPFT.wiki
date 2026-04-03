@@ -25,7 +25,9 @@ GPFT offers 28 flags divided into logical categories. Here is what each one does
 *   `monster_spawn`: Toggles monster spawning (Default: Off).
 *   `passive_spawn`: Toggles animal spawning.
 *   `spawner_spawn`: Toggles mobs spawning from Spawners.
+*   `egg_spawn`: Toggles mobs spawning from Eggs.
 *   `kill_mobs`: Allows visitors to kill animals/mobs.
+*   `lead_mobs`: Allows visitors to use lead on mobs.
 *   `monster_damage`: Toggles damage dealt by monsters to players.
 *   `use_bows`: Usage of bows and crossbows (includes a "Blocked" message).
 
